@@ -1,0 +1,118 @@
+.calc-page{
+    min-height: 600px;
+}
+
+.nasa-calc{
+    padding: 40px 20px 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background:
+      radial-gradient(900px 500px at 25% 0%, rgba(0, 90, 200, .25), transparent 60%),
+      radial-gradient(900px 500px at 80% 10%, rgba(252, 61, 33, .18), transparent 60%),
+      linear-gradient(180deg, #050712, #070A12 50%, #050712);
+}
+
+.calc-shell{
+    width: min(420px, 100%);
+    padding: 18px;
+    border-radius: 22px;
+    background: rgba(8, 12, 24, .78);
+    border: 1px solid rgba(255,255,255,.12);
+    box-shadow: 0 20px 70px rgba(0,0,0,.55);
+    backdrop-filter: blur(10px);
+}
+
+.calc-top{
+    margin-bottom: 14px;
+}
+
+.calc-title{
+    margin: 0;
+    font-size: 18px;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: #EAF0FF;
+}
+
+.calc-sub{
+    margin: 6px 0 0;
+    font-size: 12px;
+    color: rgba(234,240,255,.70);
+}
+
+.calc-screen{
+    width: 100%;
+    padding: 18px 16px;
+    border-radius: 18px;
+    margin: 12px 0 16px;
+
+    font-size: 34px;
+    font-weight: 700;
+    text-align: right;
+    color: #EAF0FF;
+
+    background:
+      radial-gradient(200px 120px at 80% 30%, rgba(75,123,255,.18), transparent 60%),
+      linear-gradient(180deg, rgba(255,255,255,.08), rgba(255,255,255,.03));
+    border: 1px solid rgba(255,255,255,.14);
+    box-shadow: inset 0 0 0 1px rgba(0,0,0,.25);
+    overflow: hidden;
+}
+
+.calc-keys .row{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.key{
+    height: 52px;
+    border-radius: 16px;
+    border: 1px solid rgba(255,255,255,.12);
+    background: rgba(255,255,255,.06);
+    color: #EAF0FF;
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.key:hover{
+    transform: translateY(-1px);
+    background: rgba(255,255,255,.09);
+}
+
+.key:active{
+    transform: translateY(0px);
+    background: rgba(255,255,255,.12);
+}
+
+.key-fn{
+    color: rgba(234,240,255,.85);
+}
+
+.key-op{
+    background: rgba(252, 61, 33, .12);
+    border-color: rgba(252, 61, 33, .28);
+}
+
+.key-op:hover{
+    background: rgba(252, 61, 33, .18);
+}
+
+.key-eq{
+    background: rgba(75,123,255,.16);
+    border-color: rgba(75,123,255,.35);
+    box-shadow: 0 0 18px rgba(75,123,255,.22);
+}
+
+.key-eq:hover{
+    background: rgba(75,123,255,.22);
+}
+
+.key-zero{
+    grid-column: span 2;
+}

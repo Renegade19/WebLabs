@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="calcStyle.css">
+    <title>Rovers</title>
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo"><img src="logo.png" alt="Logo"></div>
+            <nav class="nav">
+                <a href="#">Calculator</a>
+                <a href="About.html">About</a>
+            </nav>
+            <a href="#" class="btn">Get Calculations</a>
+        </div>
+    </header>
+    <main class="calc-page">
+        <section class="nasa-calc">
+          <div class="calc-shell">
+            <div class="calc-top">
+              <h1 class="calc-title">NASA Calculator</h1>
+              <p class="calc-sub">Orbital-grade calculations</p>
+            </div>
+
+            <div id="result" class="calc-screen">0</div>
+
+            <div class="calc-keys">
+              <div class="row">
+                <button id="btn_op_clear" class="key key-fn">C</button>
+                <button id="btn_op_sign" class="key key-fn">+/-</button>
+                <button id="btn_op_percent" class="key key-fn">%</button>
+                <button id="btn_op_div" class="key key-op">/</button>
+              </div>
+
+              <div class="row">
+                <button id="btn_digit_7" class="key">7</button>
+                <button id="btn_digit_8" class="key">8</button>
+                <button id="btn_digit_9" class="key">9</button>
+                <button id="btn_op_mult" class="key key-op">×</button>
+              </div>
+
+              <div class="row">
+                <button id="btn_digit_4" class="key">4</button>
+                <button id="btn_digit_5" class="key">5</button>
+                <button id="btn_digit_6" class="key">6</button>
+                <button id="btn_op_minus" class="key key-op">−</button>
+              </div>
+
+              <div class="row">
+                <button id="btn_digit_1" class="key">1</button>
+                <button id="btn_digit_2" class="key">2</button>
+                <button id="btn_digit_3" class="key">3</button>
+                <button id="btn_op_plus" class="key key-op">+</button>
+              </div>
+
+              <div class="row">
+                <button id="btn_digit_0" class="key key-zero">0</button>
+                <button id="btn_digit_dot" class="key">.</button>
+                <button id="btn_op_equal" class="key key-eq">=</button>
+              </div>
+            </div>
+          </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+
+            <div class="footer-logo">
+                <h2><img src="logo.png" alt="logo"></h2>
+            </div>
+
+            <div class="footer-menu">
+                <h4>Навигация</h4>
+                <a href="#">Главная</a>
+                <a href="#">Услуги</a>
+                <a href="calculator.html">Get Calculations</a>
+                <a href="About.html">About</a>
+            </div>
+
+            <div class="footer-contacts">
+                <h4>Контакты</h4>
+                <p>Email: info@mail.com</p>
+                <a src="https://github.com/Renegade19/WebLabs">GitHub</a>
+            </div>
+
+        </div>
+    </footer>
+    <script src="calculator.js"></script>
+</body>
+</html>

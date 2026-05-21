@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Mars Relay Lab — ЛР №5</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <style>
+        body {
+            min-height: 100vh;
+            background:
+                radial-gradient(circle at top, rgba(90, 110, 160, 0.25), transparent 35%),
+                linear-gradient(180deg, #050816 0%, #09111f 50%, #0d1b2a 100%);
+            color: #eaf2ff;
+            font-family: Arial, sans-serif;
+        }
+
+        .page-title {
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: 700;
+        }
+
+        .page-subtitle {
+            color: #9fb3c8;
+        }
+
+        .nasa-card {
+            background: rgba(10, 20, 35, 0.92);
+            border: 1px solid rgba(120, 160, 220, 0.25);
+            box-shadow: 0 0 20px rgba(70, 120, 220, 0.12);
+            color: #eaf2ff;
+        }
+
+        .nasa-card .card-title {
+            color: #ffffff;
+            font-weight: 700;
+        }
+
+        .nasa-card .card-text {
+            color: #c7d4e5;
+        }
+
+        .nasa-btn {
+            background-color: #0b5ed7;
+            border-color: #0b5ed7;
+        }
+
+        .nasa-btn:hover {
+            background-color: #0a53be;
+            border-color: #0a53be;
+        }
+
+        .hero-box {
+            border: 1px solid rgba(120, 160, 220, 0.25);
+            background: rgba(8, 15, 28, 0.75);
+            border-radius: 16px;
+        }
+
+        .detail-label {
+            color: #8ca4bf;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .detail-value {
+            font-size: 20px;
+            font-weight: 700;
+            color: #ffffff;
+        }
+
+        .rover-page {
+
+margin-top: 24px;
+
+        }
+
+        .rover-info {
+
+        display: flex;
+
+        justify-content: space-between;
+
+        gap: 24px;
+
+        align-items: flex-end;
+
+        margin-bottom: 24px;
+
+        }
+        .rover-stats {
+
+        display: flex;
+
+        gap: 14px;
+
+        }
+        .rover-stats div {
+
+        min-width: 130px;
+
+        padding: 16px;
+
+        border-radius: 16px;
+
+        background: rgba(10, 20, 35, 0.9);
+
+        border: 1px solid rgba(120, 160, 220, 0.25);
+
+        box-shadow: 0 0 20px rgba(70, 120, 220, 0.15);
+
+        }
+        .rover-stats span {
+
+        display: block;
+
+        color: #8ca4bf;
+
+        font-size: 12px;
+
+        text-transform: uppercase;
+
+        letter-spacing: 1px;
+
+        }
+        .rover-stats strong {
+
+        display: block;
+
+        margin-top: 6px;
+
+        color: white;
+
+        font-size: 18px;
+
+        }
+        .rover-viewer {
+
+        width: 100%;
+
+        height: 640px;
+
+        border-radius: 28px;
+
+        overflow: hidden;
+
+        position: relative;
+
+        background:
+
+            radial-gradient(circle at center, rgba(204, 92, 45, 0.22), transparent 35%),
+
+            linear-gradient(180deg, rgba(4, 8, 18, 0.96), rgba(9, 17, 31, 0.98));
+
+        border: 1px solid rgba(120, 160, 220, 0.28);
+
+        box-shadow:
+
+            inset 0 0 80px rgba(0, 0, 0, 0.55),
+
+            0 0 45px rgba(70, 120, 220, 0.16);
+
+        }
+        .rover-viewer::before {
+
+        content: "";
+
+        position: absolute;
+
+        inset: 0;
+
+        background:
+
+            linear-gradient(transparent 95%, rgba(255,255,255,0.05) 96%),
+
+            linear-gradient(90deg, transparent 95%, rgba(255,255,255,0.05) 96%);
+
+        background-size: 40px 40px;
+
+        opacity: 0.22;
+
+        pointer-events: none;
+
+        }
+        @media (max-width: 900px) {
+
+        .rover-info {
+
+            flex-direction: column;
+
+            align-items: flex-start;
+
+        }
+
+        .rover-stats {
+
+            flex-wrap: wrap;
+
+        }
+
+        .rover-viewer {
+
+            height: 480px;
+
+        }
+
+        }
+    </style>
+</head>
+<body>
+    <div id="root"></div>
+
+    <script src="main.js" type="module"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

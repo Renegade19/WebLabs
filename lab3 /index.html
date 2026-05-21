@@ -3,6 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <title>Mars Relay Lab</title>
+    <script type="importmap">
+
+        {
+          "imports": {
+            "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+            "three/examples/jsm/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+          }
+        }
+
+    </script>
+
     <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.min.css">
     <style>
         body {
@@ -67,6 +78,143 @@
             font-size: 20px;
             font-weight: 700;
             color: #ffffff;
+        }
+
+        .rover-page {
+
+margin-top: 24px;
+
+        }
+
+        .rover-info {
+
+        display: flex;
+
+        justify-content: space-between;
+
+        gap: 24px;
+
+        align-items: flex-end;
+
+        margin-bottom: 24px;
+
+        }
+        .rover-stats {
+
+        display: flex;
+
+        gap: 14px;
+
+        }
+        .rover-stats div {
+
+        min-width: 130px;
+
+        padding: 16px;
+
+        border-radius: 16px;
+
+        background: rgba(10, 20, 35, 0.9);
+
+        border: 1px solid rgba(120, 160, 220, 0.25);
+
+        box-shadow: 0 0 20px rgba(70, 120, 220, 0.15);
+
+        }
+        .rover-stats span {
+
+        display: block;
+
+        color: #8ca4bf;
+
+        font-size: 12px;
+
+        text-transform: uppercase;
+
+        letter-spacing: 1px;
+
+        }
+        .rover-stats strong {
+
+        display: block;
+
+        margin-top: 6px;
+
+        color: white;
+
+        font-size: 18px;
+
+        }
+        .rover-viewer {
+
+        width: 100%;
+
+        height: 640px;
+
+        border-radius: 28px;
+
+        overflow: hidden;
+
+        position: relative;
+
+        background:
+
+            radial-gradient(circle at center, rgba(204, 92, 45, 0.22), transparent 35%),
+
+            linear-gradient(180deg, rgba(4, 8, 18, 0.96), rgba(9, 17, 31, 0.98));
+
+        border: 1px solid rgba(120, 160, 220, 0.28);
+
+        box-shadow:
+
+            inset 0 0 80px rgba(0, 0, 0, 0.55),
+
+            0 0 45px rgba(70, 120, 220, 0.16);
+
+        }
+        .rover-viewer::before {
+
+        content: "";
+
+        position: absolute;
+
+        inset: 0;
+
+        background:
+
+            linear-gradient(transparent 95%, rgba(255,255,255,0.05) 96%),
+
+            linear-gradient(90deg, transparent 95%, rgba(255,255,255,0.05) 96%);
+
+        background-size: 40px 40px;
+
+        opacity: 0.22;
+
+        pointer-events: none;
+
+        }
+        @media (max-width: 900px) {
+
+        .rover-info {
+
+            flex-direction: column;
+
+            align-items: flex-start;
+
+        }
+
+        .rover-stats {
+
+            flex-wrap: wrap;
+
+        }
+
+        .rover-viewer {
+
+            height: 480px;
+
+        }
+
         }
     </style>
 </head>

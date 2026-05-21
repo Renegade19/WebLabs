@@ -1,6 +1,7 @@
 import { ProductComponent } from "../../components/product/index.js";
 import { BackButtonComponent } from "../../components/back-button/index.js";
 import { MainPage } from "../main/index.js";
+import { createRoverPreview } from "../../components/three-viewer/index.js";
 
 export class ProductPage {
     constructor(parent, id) {
@@ -43,6 +44,16 @@ export class ProductPage {
                 speed: "32 Мбит/с",
                 session: "12 мин",
                 details: "Ретрансляция через орбитальный аппарат позволяет увеличить объём передаваемых данных и сократить длительность сеанса связи."
+            },
+            4: {
+                id: 4,
+                is3D: true,
+                title: "NASA Perseverance Rover",
+                text: "Интерактивная 3D-модель марсохода NASA.",
+                distance: "Марс",
+                speed: "3D GLB",
+                session: "Realtime",
+                details: "Модель марсохода Perseverance, загружаемая через Three.js и GLTFLoader."
             }
         };
 
@@ -71,7 +82,45 @@ export class ProductPage {
         backButton.render(this.clickBack.bind(this));
 
         const data = this.getData();
-        const product = new ProductComponent(this.pageRoot);
-        product.render(data);
+
+        if (data.is3D) {
+            const wrapper = document.createElement("div");
+            wrapper.className = "rover-page";
+
+            wrapper.innerHTML = `
+                <div class="rover-info">
+                    <div>
+                        <p class="detail-label">NASA 3D Mission</p>
+                        <h2 class="page-title mb-3">${data.title}</h2>
+                        <p class="page-subtitle mb-4">${data.details}</p>
+                    </div>
+
+                    <div class="rover-stats">
+                        <div>
+                            <span>Object</span>
+                            <strong>Perseverance</strong>
+                        </div>
+                        <div>
+                            <span>Format</span>
+                            <strong>GLB</strong>
+                        </div>
+                        <div>
+                            <span>Engine</span>
+                            <strong>Three.js</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="rover-viewer" class="rover-viewer"></div>
+            `;
+
+            this.pageRoot.appendChild(wrapper);
+
+            const roverContainer = document.getElementById("rover-viewer");
+            createRoverPreview(roverContainer);
+        } else {
+            const product = new ProductComponent(this.pageRoot);
+            product.render(data);
+        }
     }
 }

@@ -41,6 +41,16 @@ export class MainPage {
                 speed: "32 Мбит/с",
                 session: "12 мин",
                 details: "Марсоход передаёт данные на орбитальный аппарат, который ретранслирует их на Землю. Это наиболее эффективный режим для научных миссий."
+            },
+            {
+                id: 4,
+                src:"https://www.nasa.gov/wp-content/uploads/2020/07/pia23764.jpg",
+                title: "NASA Perseverance Rover",
+                text: "Интерактивная 3D-модель марсохода NASA.",
+                distance: "Марс",
+                speed: "3D GLB",
+                session: "Realtime",
+                details: "Модель марсохода Perseverance, загружаемая через Three.js и GLTFLoader."
             }
         ];
     }
@@ -73,6 +83,7 @@ export class MainPage {
         this.parent.insertAdjacentHTML("beforeend", html);
 
         const data = this.getData();
+
         data.forEach((item) => {
             const productCard = new ProductCardComponent(this.pageRoot);
             productCard.render(item, this.clickCard.bind(this));
